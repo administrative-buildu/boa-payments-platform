@@ -28,7 +28,7 @@ public class CartService {
                 .map(CartItem::price)                    // bug: ignores item.quantity()
                 .reduce(BigDecimal.ZERO, BigDecimal::add);
 
-        BigDecimal discount = DISCOUNT_CODES.get(discountCode);
+        BigDecimal discount = discountCode == null ? null : DISCOUNT_CODES.get(discountCode);
         if (discount != null) {
             subtotal = subtotal.subtract(subtotal.multiply(discount));
         }

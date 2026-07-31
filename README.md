@@ -4,11 +4,9 @@ This is your starting codebase for the Bank of America backend track on
 BuildU. It's a small Spring Boot service with three known gaps — each one
 matches a real BuildU ticket.
 
-> **Before relying on this repo:** this code was written directly, not
-> generated from a compiled build (no Maven/JDK network access was available
-> where it was created). Run `mvn clean install` locally first and fix
-> anything that doesn't compile before treating it as a working starting
-> point.
+> **Verified:** `mvn clean install` compiles cleanly. `mvn test` runs all
+> three tests in `CartServiceTest` — one passes, and the two described below
+> fail on purpose against the unfixed starter code.
 
 ## Running it locally
 ```bash
