@@ -1,0 +1,25 @@
+{
+  "gaps": [
+    {
+      "key": "login-ratelimit",
+      "ticket_hint": "add rate limiting to the login endpoint",
+      "file": "src/main/java/com/boa/payments/auth/LoginController.java",
+      "lines": [33, 40],
+      "summary": "The login endpoint has no protection against repeated failed attempts. This is the code the rate-limiting ticket asks you to harden."
+    },
+    {
+      "key": "cart-total-bug",
+      "ticket_hint": "total is sometimes wrong",
+      "file": "src/main/java/com/boa/payments/cart/CartService.java",
+      "lines": [26, 36],
+      "summary": "calculateTotal ignores item quantity, so any cart with multiples totals incorrectly. Find the root cause and fix it."
+    },
+    {
+      "key": "catalog-search",
+      "ticket_hint": "add search to the product catalog",
+      "file": "src/main/java/com/boa/payments/catalog/CatalogController.java",
+      "lines": [27, 30],
+      "summary": "listProducts returns the whole catalog unfiltered. Add search that handles typos, no-results, and large catalogs gracefully."
+    }
+  ]
+}
